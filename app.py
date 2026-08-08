@@ -499,6 +499,18 @@ df_all = load_data(DATA_PATH)
 # SIDEBAR - multi-level dynamic filters (UNCHANGED)
 # ---------------------------------------------------------------------------
 
+st.sidebar.markdown("### Submission Details")
+
+st.sidebar.markdown("""
+<div style="line-height: 1.6;">
+    <b>Student Name:</b> Varun Chaudhary<br>
+    <b>BITS Roll Number / ID:</b> 2025em1300204<br>
+    <b>Submission Date:</b> 8 August 2026
+</div>
+""", unsafe_allow_html=True)
+
+st.sidebar.divider()
+
 st.sidebar.title("Filters")
 
 year_min = int(df_all["Registration_Year"].min())
@@ -610,6 +622,8 @@ st.sidebar.caption(
     f"(share on a modern standard \u2014 BS6 or zero-emission \u2014 and no more than "
     f"{MAX_COMPLIANT_AGE} years old)."
 )
+
+
 
 # ---------------------------------------------------------------------------
 # Header + empty-state handling
